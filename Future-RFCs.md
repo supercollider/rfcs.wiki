@@ -1,0 +1,17 @@
+This wiki page lists RFCs that are in preliminary stages -- either being actively worked on, or RFCs that just exist as ideas right now.
+
+## In progress
+
+- @snappizz: macOS volume safety.
+
+## Ideas
+
+- Improvements to sclang debugging. See https://github.com/supercollider/supercollider/issues/281, https://github.com/supercollider/supercollider/issues/307, https://github.com/supercollider/supercollider/issues/308.
+- Server-side UGen metadata system. (see https://github.com/supercollider/supercollider/issues/2300)
+- Machine-readable post output from sclang.
+- A new NRT mode with an OSC socket. (see https://github.com/supercollider/supercollider/issues/279)
+- Merging or incorporating Bela work.
+- Unicode-aware Strings and Chars. (see https://github.com/supercollider/supercollider/issues/288)
+- Language externals.
+- Dynamic class library compilation.
+- Reform of search paths used by sclang, scsynth, and scide to ease in use cases such as standalone installations and installation of multiple concurrent versions of SuperCollider.
