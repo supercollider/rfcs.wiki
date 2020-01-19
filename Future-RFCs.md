@@ -16,3 +16,4 @@ This wiki page lists RFCs that are in preliminary stages -- either being activel
 - Dynamic class library compilation.
 - Reform of search paths used by sclang, scsynth, and scide to ease in use cases such as standalone installations and installation of multiple concurrent versions of SuperCollider.
 - AbstractObject class, similar to Ruby's BasicObject. A sketch is here: https://github.com/telephon/Neutral
+- Protect standard EQ ugens (LPF, HPF, etc) from unstable coefficient settings.
