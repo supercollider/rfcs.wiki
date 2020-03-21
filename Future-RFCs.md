@@ -17,3 +17,4 @@ This wiki page lists RFCs that are in preliminary stages -- either being activel
 - Reform of search paths used by sclang, scsynth, and scide to ease in use cases such as standalone installations and installation of multiple concurrent versions of SuperCollider.
 - AbstractObject class, similar to Ruby's BasicObject. A sketch is here: https://github.com/telephon/Neutral This would allow e.g. wrappers around objects that can carry metadata, that can implement safe object prototypes, and that can forward messages in a particular way.
 - Protect standard EQ ugens (LPF, HPF, etc) from unstable coefficient settings.
+- Global oversampling of the server, with support for custom FIR and IIR polyphase antialiasing filters as well as a good selection of built-in options.
