@@ -8,7 +8,7 @@ This wiki page lists RFCs that are in preliminary stages -- either being activel
 
 - Improvements to sclang debugging. See https://github.com/supercollider/supercollider/issues/281, https://github.com/supercollider/supercollider/issues/307, https://github.com/supercollider/supercollider/issues/308.
 - Server-side UGen metadata system. (see https://github.com/supercollider/supercollider/issues/2300)
-- Machine-readable post output from sclang.
+- Machine-readable post output from sclang (what does this mean? - Brian)
 - A new NRT mode with an OSC socket. (see https://github.com/supercollider/supercollider/issues/279)
 - Merging or incorporating Bela work (IMO doesn't need an RFC - Brian)
 - Including scnvim in main distro (Brian)
