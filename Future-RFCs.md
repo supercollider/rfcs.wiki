@@ -2,10 +2,10 @@ This wiki page lists RFCs that are in preliminary stages -- either being activel
 
 ## In progress
 
-- @snappizz: macOS volume safety.
 
 ## Ideas
 
+- macOS volume safety (Nathan).
 - Improvements to sclang debugging. See https://github.com/supercollider/supercollider/issues/281, https://github.com/supercollider/supercollider/issues/307, https://github.com/supercollider/supercollider/issues/308.
 - Server-side UGen metadata system. (see https://github.com/supercollider/supercollider/issues/2300)
 - Machine-readable post output from sclang (what does this mean? - Brian)
